@@ -5,7 +5,7 @@
   <img src="gato-claro.svg" alt="Gato em pixel sentado em cima de um monitor, com um controle de videogame ao lado" align="right" width="340">
 </picture>
 
-Faço sites e sistemas na Lumora.
+Servo de Deus. Faço sites e sistemas na Lumora.
 
 Sempre quis entender como os computadores funcionam por dentro. Programar eu achava que não era pra mim, até começar em 2023. Hoje sou formado em Engenharia de Software e sigo aprendendo a cada projeto.
 
