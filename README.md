@@ -1,9 +1,9 @@
+## Leonardo Gabriel
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gato-escuro.svg">
   <img src="gato-claro.svg" alt="Gato em pixel sentado em cima de um monitor, com um controle de videogame ao lado" align="right" width="340">
 </picture>
-
-## Leonardo Gabriel
 
 Faço sites e sistemas na Lumora.
 
