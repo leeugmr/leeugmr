@@ -5,11 +5,13 @@
   <img src="gato-claro.svg" alt="Gato em pixel sentado em cima de um monitor, com um controle de videogame ao lado" align="right" width="340">
 </picture>
 
-Servo de Deus. Faço sites e sistemas na Lumora.
+Faço sites e sistemas na Lumora.
 
 Sempre quis entender como os computadores funcionam por dentro. Programar eu achava que não era pra mim, até começar em 2023. Hoje sou formado em Engenharia de Software e sigo aprendendo a cada projeto.
 
-Fora do código: gatos, jogos, PC e o sonho de construir uma família com a minha Bia.
+Sou servo de Deus e sonho em construir uma família com a minha Bia, com Ele à frente de tudo.
+
+No tempo livre: gatos, jogos e PC.
 
 <br clear="right">
 
