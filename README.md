@@ -1,41 +1,62 @@
-<h1 align="center">Hello World 👋, I'm Leonardo Gabriel</h1>
+# Leonardo Gabriel
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=leeugmr&label=Profile%20views&color=0e75b6&style=flat" alt="leeugmr" /> </p>
+Desenvolvedor de software, editor de vídeo e designer de interfaces. Formado em Engenharia de Software pela UniFil.
 
-<img src="https://github.com/leeugmr/leeugmr/assets/96838617/748ea5d6-0102-491c-95ee-ef6b381d8c4c" alt="coding" align="right" width="450px" height="450px" />
+Na Lumora, desenvolvo sites e sistemas e edito os vídeos da marca. Moro em Porecatu, PR, e busco trabalho remoto, com disponibilidade para São Paulo.
 
-- 🖊️ Estou aprendendo **html, css, javascript e java**
-- 🎓 Estudando Engenharia de Software
-- 👨‍💻 Todos os meus projetos estarão no github
-- 🐈 Amo gatos
-- 🎮 Amo jogar 
-- 🖥️ PC enthusiast 
+[Portfólio no Behance](https://www.behance.net/leonardogabriel8) | [LinkedIn](https://www.linkedin.com/in/leonardo-gabriel-53408521a/)
 
----
-<h2 align="center">Um pouco do meu trajeto</h2>
-<div align="center">
-Entrei no mundo da programação em 2023, eu sempre fui pessoa interessada em computadores em gerais, como eles funcionam e como os programas em si são feitos. Conheci programação alguns anos atrás antes de começar e achava muito difícil e achava que não era pra mim, até que comecei a tentar entender e aprofundar a mais. E agora estou na jornada de aprendizado para melhorar cada vez mais. Com a paixão em design e experiência do usuário,  meu objetivo é se tornar um desenvolvedor front-end. No momento estou fazendo bacharelado em Engenharia de Software.
+## Desenvolvimento
 
-  <div align="center"><br>
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/leeugmr/lumora-hub-publico"><img src="imagens/lumora-hub.jpg" alt="Tela do funil de vendas no Lumora HUB"></a>
+<br><b><a href="https://github.com/leeugmr/lumora-hub-publico">Lumora HUB</a></b>
+<br>Sistema que a equipe usa para tarefas, funil de vendas, clientes, contratos e calendário editorial.
+<br><br>Next.js, React, TypeScript, Supabase
+</td>
+<td width="33%" valign="top">
+<a href="https://www.behance.net/gallery/260660667/Um-buraco-negro-para-a-bagunca-Site-da-Lumora"><img src="imagens/site-lumora.jpg" alt="Capa do projeto Site da Lumora"></a>
+<br><b><a href="https://www.behance.net/gallery/260660667/Um-buraco-negro-para-a-bagunca-Site-da-Lumora">Site da Lumora</a></b>
+<br>Site institucional com cena em 3D, otimizado para celulares e computadores mais simples.
+<br><br>Next.js, TypeScript, Three.js, GSAP
+</td>
+<td width="33%" valign="top">
+<a href="https://www.behance.net/gallery/260661833/Entre-pelas-palmeiras-Site-da-Comunidade-Elleve-se"><img src="imagens/site-elleve-se.jpg" alt="Capa do projeto Site da Comunidade Elleve-se"></a>
+<br><b><a href="https://www.behance.net/gallery/260661833/Entre-pelas-palmeiras-Site-da-Comunidade-Elleve-se">Site da Comunidade Elleve-se</a></b>
+<br>Landing page com animações por rolagem e versão própria para celular. Design de Beatriz Joquebede.
+<br><br>React, Vite, GSAP
+</td>
+</tr>
+</table>
 
----
-### __🔧 Ferramentas que eu estou usando no momento__
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" alt="HTML5" height="46" width="65" align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" alt="CSS3" height="46" width="65" align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" alt="Javascript" height="46" width="65" align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" height="46" width="65" align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VSCode" height="50" width="65" align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="46" width="65" align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" height="46" width="65" align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" alt="Intellij" height="46" width="65" align="center"> 
+## Vídeo e motion
 
----
-  <table><tr><td style="padding: 0; width=50%">
-    <img src="https://github-readme-stats.vercel.app/api/?username=leeugmr&show_icons=true&bg_color=24273a&text_color=cad3f5&icon_color=c6a0f6&title_color=8bd5ca&count_private=true&hide_border=true&hide_title=false" /></td>
-    <td style="padding: 0; width=50%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leeugmr&langs_count=7&show_icons=true&bg_color=24273a&text_color=cad3f5&icon_color=c6a0f6&title_color=8bd5ca&count_private=true&hide_border=true&hide_title=false" /></td></tr></table> 
+Projetos pessoais, com vídeo e processo no Behance.
 
----
-<code align=center>› Vamos trabalhar juntos? Contate-me :) </code>
-  <br>
-  <br>
-  <code align=center>› Email, LinkedIn e outros meios de contato estão anexados ao meu perfil</code>
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.behance.net/gallery/260658873/Tudo-em-movimento-Google-Workspace"><img src="imagens/motion-google-workspace.jpg" alt="Capa do projeto Tudo em movimento"></a>
+<br><b><a href="https://www.behance.net/gallery/260658873/Tudo-em-movimento-Google-Workspace">Tudo em movimento</a></b>
+<br>Estudo de motion a partir de um anúncio do Google Workspace.
+</td>
+<td width="33%" valign="top">
+<a href="https://www.behance.net/gallery/260658085/Um-banner-que-entra-em-campo-iFood-do-Brasil"><img src="imagens/motion-ifood.jpg" alt="Capa do projeto Um banner que entra em campo"></a>
+<br><b><a href="https://www.behance.net/gallery/260658085/Um-banner-que-entra-em-campo-iFood-do-Brasil">Um banner que entra em campo</a></b>
+<br>Estudo de motion a partir de um banner do iFood.
+</td>
+<td width="33%" valign="top">
+<a href="https://www.behance.net/gallery/260659709/She-left-me-Curta-em-motion-(2025)"><img src="imagens/she-left-me.jpg" alt="Capa do curta She left me"></a>
+<br><b><a href="https://www.behance.net/gallery/260659709/She-left-me-Curta-em-motion-(2025)">She left me</a></b>
+<br>Curta animado a partir de desenhos de mangá, de 2025.
+</td>
+</tr>
+</table>
+
+## Ferramentas
+
+- **Interface:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, GSAP e Three.js
+- **Servidor e dados:** Node.js, Express, Java, PostgreSQL e Supabase
+- **Vídeo e design:** Premiere Pro, After Effects, Photoshop, Illustrator e Figma
